@@ -8,68 +8,68 @@
 
 ## 🙋‍♂️ About Me
 
-**Développeur Fullstack Confirmé**
+**Senior Full-Stack Developer**
 
-Fullstack confirmé, je conçois et développe des architectures microservices scalables sous .NET. Passionné par la qualité du code et les bonnes pratiques, je m'intègre naturellement dans des équipes pour livrer des solutions performantes et durables.
-
----
-
-## 💼 Expérience professionnelle
-
-### Ingénieur logiciel — Bouygues Telecom
-**04/2025 – Présent | Rabat, Maroc**
-
-Participation au développement d'une solution de monitoring des alertes réseaux pour garantir la qualité de service (QoS), superviser les alertes en temps réel et suivre la performance.
-
-- Analyse des spécifications fonctionnelles et rédaction des spécifications techniques.
-- Lecture et revue de code existant.
-- Conception et développement de nouvelles fonctionnalités.
-- Support technique et correction de bugs.
-- Déploiement et automatisation de l'infrastructure.
-
-**Technologies :** Angular, .NET 8, T-SQL, SQL Server, Grafana, Camunda, Docker, Kubernetes, Ansible, GitLab CI, Git, microservices.
-
-### Ingénieur logiciel — Orange Business Services
-**08/2022 – 04/2025 | Technopolis Sala Al Jadida, Maroc**
-
-Développement et optimisation d'ABACUS, une application centralisée de tarification offrant une vision consolidée des opportunités commerciales et des analyses de rentabilité (Profit & Loss).
-
-- Conception et développement de nouvelles fonctionnalités métier.
-- Estimation des User Stories et planification des sprints.
-- Support technique et maintenance corrective du système.
-- Revues de code et gestion des Merge Requests.
-- Lead technique sur l'automatisation des tests de non-régression.
-- Scrum Master Backup pour assurer la continuité des rituels agiles.
-
-**Technologies :** Angular, .NET 8, T-SQL, SQL Server, Grafana, Camunda, Docker, Kubernetes, Ansible, GitLab CI, Git, microservices.
-
-### Ingénieur logiciel — Lear Corporation
-**02/2022 – 08/2022 | Technopolis Sala Al Jadida, Maroc**
-
-Conception d'un nouveau système de reporting des exigences.
-
-- Étude et conception de nouvelles solutions.
-- Intégration avec IBM DOORS pour la gestion des exigences.
-- Optimisation des processus de reporting et d'exportation des données.
-- Amélioration des performances avec un gain de temps d'exécution allant jusqu'à 85 %.
-
-**Technologies :** ASP.NET, EF Core, C#, Interop, OSLC, IBM DOORS, SQL Server.
-
-### Ingénieur logiciel — ATNER - Atlas Énergie
-**07/2021 – 09/2021 | Rabat, Maroc**
-
-Mise en place d'une solution GMAO/CMMS pour le processus de mise en exploitation.
-
-**Technologies :** ASP.NET, Entity Framework, JavaScript, jQuery, HTML, CSS, Bootstrap.
-
-**Méthodologie :** Scrum, Model Driven Design.
+As an experienced full-stack developer, I design and build scalable microservice architectures with .NET. Passionate about code quality and best practices, I work naturally as part of a team to deliver high-performing, long-lasting solutions.
 
 ---
 
-## 🎓 Formation
+## 💼 Professional Experience
 
-- **09/2019 – 07/2022 | Rabat, Maroc :** Ingénieur logiciel — ENSIAS - Université Mohammed V.
-- **09/2017 – 07/2019 | Rabat, Maroc :** DEUG en Mathématiques Appliquées-SMA — Faculté des Sciences de Rabat - Université Mohammed V.
+### Software Engineer — Bouygues Telecom
+**04/2025 – Present | Rabat, Morocco**
+
+Contributing to the development of a network-alert monitoring solution to ensure quality of service (QoS), monitor alerts in real time, and track performance.
+
+- Analyzing functional requirements and writing technical specifications.
+- Reading and reviewing existing code.
+- Designing and developing new features.
+- Providing technical support and fixing bugs.
+- Deploying and automating infrastructure.
+
+**Technologies:** Angular, .NET 8, T-SQL, SQL Server, Grafana, Camunda, Docker, Kubernetes, Ansible, GitLab CI, Git, microservices.
+
+### Software Engineer — Orange Business Services
+**08/2022 – 04/2025 | Technopolis Sala Al Jadida, Morocco**
+
+Developed and optimized ABACUS, a centralized pricing application providing a consolidated view of business opportunities and profitability analyses (Profit & Loss).
+
+- Designed and developed new business features.
+- Estimated user stories and planned sprints.
+- Provided technical support and corrective system maintenance.
+- Reviewed code and managed merge requests.
+- Served as technical lead for regression-test automation.
+- Acted as backup Scrum Master to ensure continuity of Agile ceremonies.
+
+**Technologies:** Angular, .NET 8, T-SQL, SQL Server, Grafana, Camunda, Docker, Kubernetes, Ansible, GitLab CI, Git, microservices.
+
+### Software Engineer — Lear Corporation
+**02/2022 – 08/2022 | Technopolis Sala Al Jadida, Morocco**
+
+Designed a new requirements-reporting system.
+
+- Researched and designed new solutions.
+- Integrated with IBM DOORS for requirements management.
+- Optimized reporting and data-export processes.
+- Improved performance, reducing execution time by up to 85%.
+
+**Technologies:** ASP.NET, EF Core, C#, Interop, OSLC, IBM DOORS, SQL Server.
+
+### Software Engineer — ATNER - Atlas Énergie
+**07/2021 – 09/2021 | Rabat, Morocco**
+
+Implemented a CMMS solution for the commissioning process.
+
+**Technologies:** ASP.NET, Entity Framework, JavaScript, jQuery, HTML, CSS, Bootstrap.
+
+**Methodology:** Scrum, Model-Driven Design.
+
+---
+
+## 🎓 Education
+
+- **09/2019 – 07/2022 | Rabat, Morocco:** Software Engineering — ENSIAS - Mohammed V University.
+- **09/2017 – 07/2019 | Rabat, Morocco:** DEUG in Applied Mathematics (SMA) — Faculty of Sciences of Rabat - Mohammed V University.
 
 ---
 
@@ -82,11 +82,11 @@ You can download or view my CV here:
 
 ## 🚀 Languages and Tools
 
-- **Plateformes :** Android, JEE, .NET Core (9), Node.js.
-- **Frameworks :** ASP.NET Core (9), Entity Framework, Vue.js, Bootstrap, Hibernate, Symfony 5, Spring Boot, Ionic, Express.js, React JS.
-- **Développement web :** HTML5, CSS3, XML, JavaScript, jQuery, JSP/Servlet, PHP, C#, Python 3.
-- **Bases de données :** MySQL, Oracle, SQL Server, MongoDB, Firebase, SQL, PL/SQL, T-SQL.
-- **Outils d'intégration et DevOps :** Git, Maven, Swagger, JUnit, Mockito, Docker, Kubernetes, Azure DevOps.
+- **Platforms:** Android, JEE, .NET Core (9), Node.js.
+- **Frameworks:** ASP.NET Core (9), Entity Framework, Vue.js, Bootstrap, Hibernate, Symfony 5, Spring Boot, Ionic, Express.js, React JS.
+- **Web development:** HTML5, CSS3, XML, JavaScript, jQuery, JSP/Servlet, PHP, C#, Python 3.
+- **Databases:** MySQL, Oracle, SQL Server, MongoDB, Firebase, SQL, PL/SQL, T-SQL.
+- **Integration and DevOps tools:** Git, Maven, Swagger, JUnit, Mockito, Docker, Kubernetes, Azure DevOps.
 
 <p align="left"> 
   <a href="https://www.cprogramming.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40"/></a>
@@ -114,19 +114,19 @@ You can download or view my CV here:
 
 ---
 
-## 🗣️ Langues
+## 🗣️ Languages
 
-- Arabe : langue maternelle
-- Français : courant
-- Anglais : courant
+- Arabic: Native
+- French: Fluent
+- English: Fluent
 
 ---
 
-## 🎸 Loisirs
+## 🎸 Interests
 
-- Musique (guitare)
-- Voyages
-- Lecture
+- Music (guitar)
+- Travel
+- Reading
 
 ---
 
